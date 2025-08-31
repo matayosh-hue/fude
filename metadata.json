@@ -1,0 +1,7 @@
+{
+  "name": "AI習字評価アプリ (AI Calligraphy Evaluator)",
+  "description": "アップロードされた習字作品の画像をAIが分析し、作品ごとに評価、スコア、批評を生成します。結果は表形式で表示され、スプレッドシートに簡単にコピーできます。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
